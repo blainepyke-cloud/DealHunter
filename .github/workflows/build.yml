@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Extract project
-        run: unzip -o DealHunter_v02.zip -d source
+        run: unzip -o DealHunter_v03.zip -d source
 
       - uses: actions/setup-java@v4
         with:
@@ -37,5 +37,5 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: DealHunter-v02-APK
+          name: DealHunter-v03-APK
           path: source/app/build/outputs/apk/debug/app-debug.apk
